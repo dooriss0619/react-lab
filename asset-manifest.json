@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/react-lab/static/css/main.f1530c41.css",
-    "main.js": "/react-lab/static/js/main.b0b7ddcc.js",
+    "main.css": "/react-lab/static/css/main.2a3cb693.css",
+    "main.js": "/react-lab/static/js/main.89b33cfa.js",
     "index.html": "/react-lab/index.html",
-    "main.f1530c41.css.map": "/react-lab/static/css/main.f1530c41.css.map",
-    "main.b0b7ddcc.js.map": "/react-lab/static/js/main.b0b7ddcc.js.map"
+    "main.2a3cb693.css.map": "/react-lab/static/css/main.2a3cb693.css.map",
+    "main.89b33cfa.js.map": "/react-lab/static/js/main.89b33cfa.js.map"
   },
   "entrypoints": [
-    "static/css/main.f1530c41.css",
-    "static/js/main.b0b7ddcc.js"
+    "static/css/main.2a3cb693.css",
+    "static/js/main.89b33cfa.js"
   ]
 }
