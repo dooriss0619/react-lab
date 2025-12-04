@@ -1,25 +1,32 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useEffect, useState } from "react"
+import Hello from "./components/Hello"
+import Login from "./components/Login"
 
-function App() {
+
+const App = ()=>{
+  const [userName,setUserName] = useState(null);
+  const handleLogin = (data)=>{
+    localStorage.setItem("USER_NAME",data);
+    setUserName(data);
+  }
+  const handleLogout=()=>{
+    localStorage.removeItem("USER_NAME");
+    setUserName('');
+  }
+  useEffect(()=>{
+    //로컬 스토리지에 userName이 있는지 체크
+    const saved = localStorage.getItem("USER_NAME");
+    setUserName(saved);
+  },[]);
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div id="app">
+      {userName ? (
+        <Hello user={userName} onLogout={handleLogout} />
+      ) : (
+        <Login onLogin={handleLogin} />
+      )}
     </div>
-  );
+  )
 }
 
-export default App;
+export default App
